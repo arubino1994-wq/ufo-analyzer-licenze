@@ -1,0 +1,13 @@
+{
+ "dati": {
+  "prodotto": "UFO Analyzer",
+  "emesso": "2026-12-13T20:05:43Z",
+  "licenze": {
+   "2A963ABCD4FC": {
+    "stato": "attiva",
+    "scadenza": "2027-12-12"
+   }
+  }
+ },
+ "firma": "8xlrke/aksUCeM+9TQxGszNBKmAWQOIfMqVMVMqtwy6V91TB84AnBdsiXR0okcQfDRJjC1eJhEoItbx7qcrYBg=="
+}
